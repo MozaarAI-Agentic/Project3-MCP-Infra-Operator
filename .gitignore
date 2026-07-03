@@ -1,0 +1,29 @@
+﻿# Python
+venv/
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# Environment (contient les cles API)
+.env
+
+# Outputs runtime
+output/
+*.log
+
+# Kubernetes kubeconfig (sensible)
+.kube/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Cache
+.cache/

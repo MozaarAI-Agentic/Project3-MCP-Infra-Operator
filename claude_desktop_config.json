@@ -1,0 +1,19 @@
+﻿{
+  "mcpServers": {
+    "mcp-infra-operator": {
+      "command": "python",
+      "args": [
+        "-m",
+        "src.mcp_server.server",
+        "stdio"
+      ],
+      "cwd": "C:\\Users\\DELL\\Documents\\AAA\\Agentique\\Projets_IA_Agentic\\Projet3\\mcp-infra-operator",
+      "env": {
+        "PYTHONPATH": "C:\\Users\\DELL\\Documents\\AAA\\Agentique\\Projets_IA_Agentic\\Projet3\\mcp-infra-operator",
+        "MCP_MASTER_TOKEN": "mcp-dev-2026",
+        "ALLOWED_NAMESPACES": "default,monitoring",
+        "CLAUDE_MODEL": "claude-sonnet-4-6"
+      }
+    }
+  }
+}
