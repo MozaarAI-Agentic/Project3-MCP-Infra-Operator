@@ -11,6 +11,7 @@
 [![CI](https://img.shields.io/badge/CI-passing-22C55E?style=for-the-badge&logo=github-actions&logoColor=white)](./github/workflows/ci.yml)
 [![Tests](https://img.shields.io/badge/Tests-40_passed-22C55E?style=for-the-badge)](./tests)
 [![License](https://img.shields.io/badge/License-MIT-22C55E?style=for-the-badge)](./LICENSE)
+[![HuggingFace](https://img.shields.io/badge/Demo-HuggingFace_Space-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)](https://huggingface.co/spaces/Mozaar/Project3-MCP-Infra-Operator)
 
 **[🇬🇧 English](#english-version) · [🇫🇷 Français](#version-française)**
 
